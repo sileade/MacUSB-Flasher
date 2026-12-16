@@ -368,7 +368,7 @@ temp_usb_mode() {
 
 # --- ГЛАВНОЕ МЕНЮ ---
 show_banner
-check_for_updates
+check_for_updates "$@"
 check_deps
 
 echo -e "${BOLD}Что вы хотите сделать?${NC}"
